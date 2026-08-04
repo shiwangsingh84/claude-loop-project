@@ -75,3 +75,17 @@ Explain the plan briefly before making multi-file changes.
 After editing, run the project verification command when appropriate.
 
 Summarize what changed, what was verified, and what still needs attention.
+
+Automation Safety Rules
+
+Before installing dependencies, explain why the dependency is needed and wait for approval.
+
+Before deleting files, list the files and explain why each one should be removed.
+
+Before committing, show the Git status summary and wait for approval.
+
+Never push to a remote repository unless the user explicitly asks for a push in the current session.
+
+Stop and ask for guidance if a task requires credentials, secrets, billing changes, deployment changes, or access to private systems.
+
+Stop and ask for guidance if the requested work would require changing files outside the task scope.
