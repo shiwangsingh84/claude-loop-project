@@ -1,0 +1,1 @@
+Run the smallest relevant failing command. If the failure is clear and the next fix is safe, make one focused change. After the change, run the focused command again. If the focused command passes, run npm run check:full. Stop if a new unrelated failure appears, if the same failure remains after two focused attempts, or if the fix requires a product decision. Do not commit.

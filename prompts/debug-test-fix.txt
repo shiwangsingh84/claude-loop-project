@@ -1,0 +1,8 @@
+Follow DEBUGGING_WORKFLOW.md.
+Reproduce the current failure with the smallest relevant command.
+Read the failure output before editing. Identify the likely root cause.
+Make the smallest safe change. Do not weaken tests unless the test is clearly incorrect.
+Run the focused verification command.
+Run npm run check:full before completion.
+Summarize the root cause, changed files, verification commands, and final result.
+Stop and ask for guidance if the expected behavior is unclear or the same failure remains after two focused attempts.
