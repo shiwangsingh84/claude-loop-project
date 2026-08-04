@@ -89,3 +89,9 @@ Never push to a remote repository unless the user explicitly asks for a push in 
 Stop and ask for guidance if a task requires credentials, secrets, billing changes, deployment changes, or access to private systems.
 
 Stop and ask for guidance if the requested work would require changing files outside the task scope.
+
+Website Verification Rules  
+Use npm run verify:website when validating website changes.  
+Use npm run check:full when validating the full local project workflow.  
+Do not claim website work is complete until the relevant verification command passes or the blocker is clearly explained.  
+After website changes, summarize the changed files, the verification command used, and the result.

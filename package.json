@@ -10,6 +10,7 @@
     "test:a11y": "vitest run tests/accessibility",
     "check": "npm run test && npm run build",
     "check:full": "npm run test && npm run test:a11y && npm run build",
+    "verify:website": "node scripts/verify-website.mjs",
     "preflight": "node scripts/preflight.mjs",
     "deploy:check": "node scripts/check-deployment.mjs",
     "deploy:ready": "node scripts/mark-deployment-ready.mjs"
