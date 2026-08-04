@@ -1,0 +1,75 @@
+Project Name
+
+Claude Loop Workspace
+
+Project Purpose
+
+This is a small Vite and Vitest practice project for learning Claude Code loop engineering. Use it as a safe workspace for building, testing, reviewing, and improving agent workflows.
+
+Project Structure
+
+index.html contains the page entry point.
+
+src/main.js contains the main application rendering logic.
+
+src/styles.css contains the page styling.
+
+tests/main.test.js contains the Vitest test for the homepage output.
+
+SETUP.md contains setup notes for the local environment.
+
+Core Commands
+
+Install dependencies with npm install.
+
+Start the local development server with npm run dev.
+
+Run tests with npm run test.
+
+Create a production build with npm run build.
+
+Run full verification with npm run check.
+
+Coding Rules
+
+Keep the project simple and readable.
+
+Prefer small changes over large rewrites.
+
+Do not add new dependencies unless the task clearly requires them.
+
+Do not rename files unless the task explicitly asks for it.
+
+Keep exported functions easy to test.
+
+Use plain JavaScript modules.
+
+Keep CSS readable and avoid unnecessary complexity.
+
+Testing Rules
+
+Run npm run check after any code or style change.
+
+If npm run check fails, inspect the error before making another change.
+
+Do not claim a task is complete until the relevant verification command has passed or the blocker has been clearly explained.
+
+Git Workflow Rules
+
+Inspect git status before making changes.
+
+Keep changes focused on the requested task.
+
+Do not commit unless the user asks for a commit.
+
+Before summarizing work, inspect the final diff or status.
+
+Claude Code Workflow Rules
+
+Start by understanding the relevant files before editing.
+
+Explain the plan briefly before making multi-file changes.
+
+After editing, run the project verification command when appropriate.
+
+Summarize what changed, what was verified, and what still needs attention.
