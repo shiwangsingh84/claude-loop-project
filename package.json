@@ -1,0 +1,25 @@
+{
+  "name": "claude-loop-workspace",
+  "version": "1.0.0",
+  "description": "A safe practice project for Claude Code loop engineering workflows.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "vitest run",
+    "check": "npm run test && npm run build"
+  },
+  "keywords": [
+    "claude-code",
+    "loop-engineering",
+    "ai-agents",
+    "developer-workflows"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "latest",
+    "vite": "latest",
+    "vitest": "latest"
+  }
+}
