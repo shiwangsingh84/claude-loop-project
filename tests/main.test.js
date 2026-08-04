@@ -8,10 +8,11 @@ describe("createHomePage", () => {
         expect(html).toContain("Build Developer Workflows");
         expect(html).toContain("View the workflow");
     });
-
-    it("renders the workflow section the CTA links to", () => {
+    it("renders the workflow section", () => {
         const html = createHomePage();
-        expect(html).toContain('href="#workflow"');
-        expect(html).toContain('id="workflow"');
+        expect(html).toContain("Context, Action, Verification, Repeat");
+        expect(html).toContain("Claude starts by reading the project rules");
+        expect(html).toContain("The project check confirms");
+        expect(html).toContain("continues only when the next step is clear");
     });
 });
