@@ -1,6 +1,6 @@
 {
   "environment": "local-preview",
-  "status": "pending",
-  "message": "Waiting for local verification.",
-  "updatedAt": null
+  "status": "ready",
+  "message": "Local verification completed successfully.",
+  "updatedAt": "2026-08-04T18:58:04.880Z"
 }
