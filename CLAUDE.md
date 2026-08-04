@@ -68,6 +68,8 @@ Claude Code Workflow Rules
 
 Start by understanding the relevant files before editing.
 
+When the user asks for inspection, summary, review, or explanation only, do not edit files unless the user explicitly asks for changes.
+
 Explain the plan briefly before making multi-file changes.
 
 After editing, run the project verification command when appropriate.
