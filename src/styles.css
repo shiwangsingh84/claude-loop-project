@@ -108,7 +108,7 @@ h3 {
 }
 
 .proof-section {
-    padding-bottom: 104px;
+    padding-bottom: 24px;
 }
 
 .proof-list {
@@ -129,6 +129,42 @@ h3 {
     box-shadow: 0 14px 40px rgba(17, 24, 39, 0.06);
 }
 
+.cta-section {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 56px 24px 104px;
+}
+
+.cta-panel {
+    padding: 56px 40px;
+    border-radius: 28px;
+    background: #111827;
+    box-shadow: 0 24px 70px rgba(17, 24, 39, 0.18);
+}
+
+.cta-panel .eyebrow {
+    color: #a5b4fc;
+}
+
+.cta-panel h2 {
+    color: #ffffff;
+}
+
+.cta-panel .lede {
+    color: #d1d5db;
+}
+
+.cta-panel .primary-link {
+    color: #ffffff;
+}
+
+.cta-note {
+    margin: 24px 0 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #9ca3af;
+}
+
 @media (max-width: 900px) {
     .workflow-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -146,5 +182,9 @@ h3 {
 
     .workflow-card {
         min-height: auto;
+    }
+
+    .cta-panel {
+        padding: 40px 24px;
     }
 }

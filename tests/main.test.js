@@ -22,4 +22,19 @@ describe("createHomePage", () => {
         expect(html).toContain("Project memory explains how Claude should work");
         expect(html).toContain("Accessibility checks catch common user experience problems early");
     });
+    it("renders the call to action section", () => {
+        const html = createHomePage();
+        expect(html).toContain("Start the Loop");
+        expect(html).toContain("Set the Goal, Then Let Verification Decide");
+        expect(html).toContain("Describe the outcome you want");
+        expect(html).toContain("Review the loop again");
+        expect(html).toContain("Nothing here is finished until npm run check:full passes");
+    });
+    it("renders the four page sections in order", () => {
+        const html = createHomePage();
+        const order = ["hero-section", "workflow-section", "proof-section", "cta-section"];
+        const positions = order.map((section) => html.indexOf(section));
+        expect(positions.every((position) => position >= 0)).toBe(true);
+        expect([...positions].sort((a, b) => a - b)).toEqual(positions);
+    });
 });
