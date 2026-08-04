@@ -8,7 +8,9 @@
     "build": "vite build",
     "test": "vitest run",
     "check": "npm run test && npm run build",
-    "preflight": "node scripts/preflight.mjs"
+    "preflight": "node scripts/preflight.mjs",
+    "deploy:check": "node scripts/check-deployment.mjs",
+    "deploy:ready": "node scripts/mark-deployment-ready.mjs"
   },
   "keywords": [
     "claude-code",
